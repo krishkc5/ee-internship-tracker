@@ -1,5 +1,38 @@
 [
   {
+    "id": "e8a792c0d8db5cdfb8b518105c032e22",
+    "title": "Intern - Embedded Machine Learning Engineer - AI/ML",
+    "company": "Cirrus Logic",
+    "location": "Austin, TX",
+    "url": "https://jobs.eu.lever.co/cirrus/970d9205-90ba-4caf-848c-b78684dbd6c7/apply",
+    "description": "",
+    "posted_date": "2026-12-15",
+    "scraped_date": "2026-12-15 09:52:41",
+    "source": "Simplify"
+  },
+  {
+    "id": "eb84ed297217d0c2e9ce4f72a35cfb6c",
+    "title": "Hardware Test and Reliability Intern",
+    "company": "Skydio",
+    "location": "San Mateo, CA",
+    "url": "https://jobs.ashbyhq.com/skydio/4a1441bf-6979-46d0-a466-d9b8fd0a9762/application",
+    "description": "",
+    "posted_date": "2026-12-15",
+    "scraped_date": "2026-12-15 09:52:41",
+    "source": "Simplify"
+  },
+  {
+    "id": "cd685e6459efc0585d5e0465d7253de1",
+    "title": "R&D Intern - Hardware & Cyber Engineering",
+    "company": "Baxter International",
+    "location": "Johnsburg, IL",
+    "url": "https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Round-Lake-Illinois/Intern--R-D---Hardware---Cyber-Engineering-_JR-200551-1",
+    "description": "",
+    "posted_date": "2026-12-15",
+    "scraped_date": "2026-12-15 09:52:41",
+    "source": "Simplify"
+  },
+  {
     "id": "596ba5111afdd07acd598b69ffd75de0",
     "title": "Electronic Systems and Hardware Co-Op",
     "company": "Pennsylvania State University",
